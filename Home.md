@@ -1,2 +1,2 @@
 Welcome to the RGMToPRISM wiki!
-[Create a Tropos Model]
+* [[Create a Tropos Model]]
