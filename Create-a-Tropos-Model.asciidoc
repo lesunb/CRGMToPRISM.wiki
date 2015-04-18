@@ -12,5 +12,4 @@ http://se.itc.it/morandini/eu.fbk.se.taom4e.updateSite
 
 * Draw Tropos diagerams with actors and their goal models (double-click on an actor to open the 'baloon' with its goal model).
 
-* Generate a Jadex agent by: 
-  + right-click on an agent modelled in Taom4e, 
+* Generate a PRISM model 
