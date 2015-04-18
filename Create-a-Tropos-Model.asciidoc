@@ -1,0 +1,16 @@
+from taom4e documentation:
+
+== Steps:
+. Install the plug-ins from the Taom4e update site: 
+http://se.itc.it/morandini/eu.fbk.se.taom4e.updateSite
+
+(Please, prior to the installation, remove old it.itc.sra.taom4e.* jar files and folders that were not installed through the Eclipse update manager, from the eclipse/plugins directory.
+
+== Modelling Steps:
+
+* In any eclipse project, create a new Tropos model (New->other->Taom4E platform->Tropos model)
+
+* Draw Tropos diagerams with actors and their goal models (double-click on an actor to open the 'baloon' with its goal model).
+
+* Generate a Jadex agent by: 
+  + right-click on an agent modelled in Taom4e, 
