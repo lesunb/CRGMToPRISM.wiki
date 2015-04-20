@@ -8,8 +8,8 @@ http://se.itc.it/morandini/eu.fbk.se.taom4e.updateSite
 
 == Modelling Steps:
 
-* In any eclipse project, create a new Tropos model (New->other->Taom4E platform->Tropos model)
+* In any eclipse project, create a new Tropos model (File->New->Other->TAOM4E platform->Tropos Model)
 
-* Draw Tropos diagerams with actors and their goal models (double-click on an actor to open the 'baloon' with its goal model).
+* Draw Tropos diagrams with actors and their goal models (double-click on an actor to open the 'baloon' with its goal model). A good tutorial is also here: http://selab.fbk.eu/taom/
 
 * Generate a PRISM model 
